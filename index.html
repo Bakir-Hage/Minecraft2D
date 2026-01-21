@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Minecraft Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="landing-page">
+      <h1>🎮 2D Minecraft Game</h1>
+      <p>Welcome to a simple 2D version of Minecraft!</p>
+      <p><strong>How to Play:</strong></p>
+      <p>
+        1. Select a tool<br />
+        2. Click tiles to remove<br />
+        3. Click inventory to place<br />
+        4. Reset to start over
+      </p>
+      <button id="start-btn">Start Game</button>
+    </div>
+
+    <div id="game-page">
+      <h1>🎮 2D Minecraft</h1>
+
+      <div class="instructions">
+        <strong>Selected Tool:</strong>
+        <span id="selected-tool-display">None</span> | <strong>Mode:</strong>
+        <span id="mode-display">Remove</span>
+      </div>
+
+      <div id="tools">
+        <button class="tool" data-tool="axe">🪓 Axe</button>
+        <button class="tool" data-tool="pickaxe">⛏ Pickaxe</button>
+        <button class="tool" data-tool="shovel">🧹 Shovel</button>
+      </div>
+
+      <div id="world"></div>
+
+      <div id="inventory-section">
+        <h2>📦 Inventory</h2>
+        <div id="inventory"></div>
+      </div>
+
+      <button id="reset-btn">🔄 Reset Game</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
